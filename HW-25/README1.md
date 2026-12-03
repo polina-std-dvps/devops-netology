@@ -19,14 +19,14 @@
 
 
 
-![Скрин к 1му заданию 1]()
+![Скрин к 1му заданию 1](https://github.com/polina-std-dvps/devops-netology/blob/main/HW-25/task_1.png)
 
 
 
 --- 
 
 
-![Скрин к 1му заданию 2]()
+![Скрин к 1му заданию 2](https://github.com/polina-std-dvps/devops-netology/blob/main/HW-25/task_2.png)
 
 
 --- 
